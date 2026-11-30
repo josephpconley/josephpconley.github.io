@@ -120,6 +120,17 @@
         "Anthropic priced the largest IPO ever at $83 a share, raising $81.3B plus a $26B private placement; ANT opened at $111.50 on Nov 19 and ended its first week at $88.91, still above the offer, as Jensen Huang's ouster at Nvidia and rate worries hit AI stocks (Anthropic, CNBC).",
         "Oracle said its OpenAI infrastructure contract is fully funded after a $20B stock-and-notes raise, easing financing doubts, while OpenAI's Q3 adjusted operating loss widened to $10.9B and California's attorney general sued it over AI safety lapses (Oracle, Reuters/WSJ)."
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "p_believer": 91,
+      "p_skeptic": 4,
+      "p_no_bet": 5,
+      "who_ahead": "Believer",
+      "bullets": [
+        "Anthropic shares fell as low as $73.85 on Nov 25, below the $83 IPO price, then jumped 11% on Nov 27 to $91.88 and traded near $97 premarket on Nov 30 ahead of MSCI index inclusion; Queensland paused its planned first Australian data-centre campus for 60 business days (Yahoo Finance, Bloomberg, Reuters).",
+        "Prediction markets cut the odds of an OpenAI IPO announcement by June 2027 to ~28% from ~50% (CNBC, Nov 25), and Polymarket priced an OpenAI bankruptcy by end-2028 at ~15%; OpenAI kept shipping, rolling out GPT-6.2 Sol and expanding ChatGPT ads to more countries."
+      ]
     }
   ]
 }

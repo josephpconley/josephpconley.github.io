@@ -27,6 +27,12 @@ title: AI Viability Wager
 
 Newest first.
 
+### Nov 30, 2026
+
+- **Believer**: 91% &nbsp;&nbsp; **Skeptic**: 4% &nbsp;&nbsp; **No‑bet**: 5%
+- Anthropic shares fell as low as $73.85 on Nov 25, below the $83 IPO price, then jumped 11% on Nov 27 to $91.88 and traded near $97 premarket on Nov 30 ahead of MSCI index inclusion; Queensland paused its planned first Australian data-centre campus for 60 business days (Yahoo Finance, Bloomberg, Reuters).
+- Prediction markets cut the odds of an OpenAI IPO announcement by June 2027 to ~28% from ~50% (CNBC, Nov 25), and Polymarket priced an OpenAI bankruptcy by end-2028 at ~15%; OpenAI kept shipping, rolling out GPT-6.2 Sol and expanding ChatGPT ads to more countries.
+
 ### Nov 23, 2026
 
 - **Believer**: 91% &nbsp;&nbsp; **Skeptic**: 4% &nbsp;&nbsp; **No‑bet**: 5%

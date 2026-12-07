@@ -27,6 +27,12 @@ title: AI Viability Wager
 
 Newest first.
 
+### Dec 7, 2026
+
+- **Believer**: 91% &nbsp;&nbsp; **Skeptic**: 4% &nbsp;&nbsp; **No‑bet**: 5%
+- OpenAI's annualized revenue stalled near $50B at the end of November, about 20% below internal Q4 targets (WSJ, Dec 4); it now expects ~$45B of 2026 cash burn and ~$40B more in 2027 and is struggling to close its $20B round at $1.25T, though it reportedly holds ~$130B of cash (The Information, FT, Fortune).
+- Anthropic shares closed at a record $126 on Dec 4, up ~37% on the week, after being named to join the Nasdaq-100 on Dec 21, then slipped ~5% premarket Dec 7; Polymarket still priced an OpenAI bankruptcy by end-2028 near 16%.
+
 ### Nov 30, 2026
 
 - **Believer**: 91% &nbsp;&nbsp; **Skeptic**: 4% &nbsp;&nbsp; **No‑bet**: 5%

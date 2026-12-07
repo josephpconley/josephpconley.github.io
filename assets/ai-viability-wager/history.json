@@ -131,6 +131,17 @@
         "Anthropic shares fell as low as $73.85 on Nov 25, below the $83 IPO price, then jumped 11% on Nov 27 to $91.88 and traded near $97 premarket on Nov 30 ahead of MSCI index inclusion; Queensland paused its planned first Australian data-centre campus for 60 business days (Yahoo Finance, Bloomberg, Reuters).",
         "Prediction markets cut the odds of an OpenAI IPO announcement by June 2027 to ~28% from ~50% (CNBC, Nov 25), and Polymarket priced an OpenAI bankruptcy by end-2028 at ~15%; OpenAI kept shipping, rolling out GPT-6.2 Sol and expanding ChatGPT ads to more countries."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "p_believer": 91,
+      "p_skeptic": 4,
+      "p_no_bet": 5,
+      "who_ahead": "Believer",
+      "bullets": [
+        "OpenAI's annualized revenue stalled near $50B at the end of November, about 20% below internal Q4 targets (WSJ, Dec 4); it now expects ~$45B of 2026 cash burn and ~$40B more in 2027 and is struggling to close its $20B round at $1.25T, though it reportedly holds ~$130B of cash (The Information, FT, Fortune).",
+        "Anthropic shares closed at a record $126 on Dec 4, up ~37% on the week, after being named to join the Nasdaq-100 on Dec 21, then slipped ~5% premarket Dec 7; Polymarket still priced an OpenAI bankruptcy by end-2028 near 16%."
+      ]
     }
   ]
 }
